@@ -4,13 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Experiment 7</title>
+     <style>
+        body {
+            border: 2px solid black;
+            padding: 7px;
+            margin: 30px 12px;
+            height: 180px;
+        }
+
+        header {
+            background-color: rgb(232, 253, 117);
+            text-align: center;
+            padding: 15px;
+        }
+
+        header span {
+            color: rgb(236, 76, 76);
+        }
+
+        .inline-block-menu ul {
+            padding: 0;
+            margin-top: 14px;
+            margin-bottom: 10px;
+        }
+
+        .inline-block-menu li {
+            display: inline-block;
+            list-style: none;
+            margin-right: 10px;
+        }
+
+        .inline-block-menu a {
+            display: inline-block;
+            background-color: rgb(230, 173, 196);
+            color: darkblue;
+            text-decoration: none;
+            padding: 10px 5px;
+        }
+
+        .flex-menu ul {
+            display: flex;
+            gap: 10px;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .flex-menu li {
+            list-style: none;
+        }
+
+        .flex-menu a {
+            display: block;
+            background-color: lightgreen;
+            color: darkblue;
+            text-decoration: none;
+            padding: 10px 5px;
+        }
+    </style>
 </head>
 <body>
        <header>
         My<span>Website</span>Navigation
     </header>
     <!-- Inline-block Example -->
-     <nav class="inline-block-menu" aia-label="Main navigation"
+     <nav class="inline-block-menu" aia-label="Main navigation">
          <ul>
             <li><a href="#">Home</a></li>
             <li><a href="#">About</a></li>
